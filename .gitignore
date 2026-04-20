@@ -1,5 +1,5 @@
 *.pdf
-*.txt
+assignment.txt
 __pycache__/
 outputs/
 checkpoints/

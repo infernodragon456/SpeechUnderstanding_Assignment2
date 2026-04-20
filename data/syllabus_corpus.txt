@@ -1,0 +1,40 @@
+Speech understanding covers acoustic phonetics cepstrum and linear prediction.
+The short time Fourier transform yields the spectrogram used for feature extraction.
+Mel frequency cepstral coefficients MFCC are standard features for speech recognition.
+Linear frequency cepstral coefficients LFCC are used for anti spoofing countermeasures.
+Constant Q cepstral coefficients CQCC provide better resolution at low frequencies.
+The fundamental frequency F0 describes pitch contours of voiced speech.
+Voice activity detection VAD separates speech from non speech regions.
+Language identification LID assigns a language label to each frame of audio.
+Automatic speech recognition ASR decodes acoustic features into word sequences.
+Hidden Markov models and connectionist temporal classification are classical ASR frameworks.
+Transformer encoders wav2vec and whisper are modern self supervised speech models.
+Stochastic gradient descent optimises neural network parameters with mini batches.
+Beam search decoding balances acoustic likelihood against a language model prior.
+Shallow fusion adds a weighted language model log probability at each decoding step.
+A Kneser Ney smoothed n gram model handles unseen word contexts with back off.
+Code switching is the alternation between languages within a single utterance.
+Hinglish is a code switched register mixing Hindi and English technical terms.
+Grapheme to phoneme G2P conversion maps orthography to a phonemic representation.
+The international phonetic alphabet IPA provides a unified phoneme inventory.
+Retroflex consonants and schwa deletion are distinctive features of Hindi phonology.
+Text to speech TTS systems generate acoustic waveforms from textual input.
+Variational inference with adversarial training VITS is a conditional VAE TTS model.
+YourTTS and Meta MMS are multilingual zero shot voice cloning systems.
+A speaker embedding x vector or d vector captures speaker identity.
+Dynamic time warping DTW aligns two temporal sequences of variable length.
+Prosody warping transfers the pitch and energy contour of a source speaker onto a target.
+Mel cepstral distortion MCD measures the spectral similarity between two utterances.
+Word error rate WER measures recognition accuracy with substitutions insertions and deletions.
+Equal error rate EER is the operating point where false acceptance equals false rejection.
+Spoofing detection classifies audio as bona fide or synthetic countermeasure.
+Adversarial perturbations such as the fast gradient sign method FGSM fool neural classifiers.
+Signal to noise ratio SNR measures the level of desired signal against background noise.
+Spectral subtraction reduces stationary noise by subtracting an estimated noise spectrum.
+DeepFilterNet applies a deep learned filter for speech enhancement and denoising.
+Reverb and background noise degrade classroom recording quality.
+A confusion matrix summarises classification performance across categories.
+Ablation studies quantify the contribution of individual components of a pipeline.
+IEEE and CVPR conferences use a two column paper format.
+Low resource languages such as Santali Maithili and Gondi have limited training data.
+Phoneme inventories differ substantially across Indo Aryan and Dravidian languages.
