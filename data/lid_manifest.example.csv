@@ -1,0 +1,4 @@
+path,utt_label,frame_label_path
+audio/train/clip_0001.wav,0,labels/train/clip_0001.npy
+audio/train/clip_0002.wav,1,labels/train/clip_0002.npy
+audio/train/clip_0003_mixed.wav,0,labels/train/clip_0003_mixed.npy

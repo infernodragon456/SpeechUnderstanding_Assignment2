@@ -1,0 +1,10 @@
+{
+  "_note": "Hand-curated overrides for Hinglish words whose rule-based IPA is off (optional; merge into HinglishG2P via overrides=).",
+  "stochastic":  "stəkˈæstɪk",
+  "cepstrum":    "ˈkɛpstɹəm",
+  "spectrogram": "ˈspɛktɹəɡɹæm",
+  "phoneme":     "ˈfoʊniːm",
+  "algorithm":   "ˈælɡəɹɪðəm",
+  "आवृत्ति":      "aːʋɾɪt̪t̪ɪ",
+  "ध्वनि":       "d̪ʱʋənɪ"
+}
