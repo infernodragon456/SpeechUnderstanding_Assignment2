@@ -69,4 +69,4 @@ Outputs:
 - **Anti-spoofing** is a small CNN on LFCC deltas trained on `bona-fide vs cloned`
   pairs generated from Part III.
 
-See `report/` for the full write-up.
+See `implementation_note` and `report` for the full write-up.
