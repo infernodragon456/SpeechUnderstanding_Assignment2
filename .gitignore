@@ -1,4 +1,4 @@
-*.pdf
+assignment.pdf
 assignment.txt
 __pycache__/
 outputs/
@@ -12,3 +12,4 @@ checkpoints/
 .env.development
 .env.test
 .env.production
+report/
